@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Scene 7.6, Innovation Fields</title>
+<link rel="stylesheet" href="poster-sign.css"><link rel="stylesheet" href="scene-7-6.css">
+<div id="stage">
+  <p id="wait">Loading, about 10 seconds: the figures are being shaped.</p>
+  <canvas id="land"></canvas><svg id="lines" viewBox="0 0 1200 675"></svg><canvas id="table"></canvas>
+  <svg id="mark" viewBox="0 0 122 50"><rect x="10" width="44" height="50" rx="5" fill="#B1BE4D"/><rect x="62" width="50" height="50" rx="5" fill="#80BDBD" opacity=".45"/><rect y="34" width="122" height="8" fill="#356259"/><text x="32" y="26">in</text><text x="87" y="26" opacity=".5">on</text></svg>
+
+  <h1 id="all" data-from="0" data-to="0">In each of the five Living Labs, people work out their own vision of sustainable and resilient agricultural and food systems.</h1>
+  <h1 class="top" id="gather" data-from="1" data-to="2">To move towards these visions, research is organised around Innovation Fields.</h1>
+  <h1 class="top" data-from="3" data-to="3">Innovation Fields connect research across the Living Labs.</h1>
+  <div id="names"></div><div id="labels"></div>
+  <div id="sign-c"></div><div id="sign-d"></div>
+</div>
+<script>
+  // The figures take some seconds of work: start only when the notice above has been drawn.
+  requestAnimationFrame(() => setTimeout(() => ["../style-samples/data/lands.js", "../style-samples/dist/fields.js", "poster-sign.js", "scene-7-6.js"]
+    .forEach((src) => document.body.append(Object.assign(document.createElement("script"), { src, async: false })))));
+</script>
+<script src="../handover.js"></script>
+</html>

@@ -1,0 +1,15 @@
+html, body { margin: 0; height: 100%; background: #fff; overflow: hidden; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1200px; height: 675px; transform-origin: 0 0; transform: scale(var(--k)) translate(-50%, -50%); font-family: "Segoe UI", sans-serif; color: #16201d; cursor: default; user-select: none; overflow: hidden; }
+#land { position: absolute; left: 0; top: 0; width: 1200px; height: 675px; } #stage > svg { position: absolute; inset: 0; width: 1200px; height: 675px; fill: #16201d; overflow: visible; }
+#labels { transition: opacity .35s ease; } #labels.off, #mark.off { opacity: 0; } #mark { transition: opacity .5s ease; } #mark .other { opacity: .47; transition: opacity .8s ease; } #mark.both .other { opacity: 1; }
+.where { font-size: 15px; font-weight: 600; fill: #24443d; opacity: 0; transition: opacity .6s ease; paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; } .where.show { opacity: 1; }
+.city { font-size: 12.5px; fill: #465555; paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; } #labels circle { fill: #33443f; stroke: #fff; stroke-width: 1.2; }
+
+#rays { stroke: #33443f; stroke-opacity: .45; stroke-width: 1; fill: none; } .glass { fill: #f8faf6; } .rim { fill: none; stroke: #33443f; stroke-width: 1.8; }
+#title text { text-anchor: middle; } #title { opacity: 0; transition: opacity .35s ease; } #title.show { opacity: 1; } .big { font-size: 32px; font-weight: 600; fill: #356259; } .feature { font-size: 21px; }
+#mark text { font-size: 24px; font-weight: 600; text-anchor: middle; }
+#texts text { text-anchor: middle; } .huge { font-size: 76px; font-weight: 600; } .kind, .sub { font-size: 17px; } .kind { font-weight: 600; } .ask { font-size: 15.5px; }
+.word { font-size: 20px; font-weight: 600; fill: #fff; } #places path { fill: #356259; stroke: #24443d; stroke-width: .8; } #inter, #l2 { opacity: .28; }
+.question { font-size: 35px; font-weight: 600; fill: #356259; } #ask { transition: opacity .4s ease; } #ask.off { opacity: 0; }
+
+#sign { position: absolute; left: 30px; top: 560px; }

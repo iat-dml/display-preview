@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Scene 7.5, co-designing the goals</title>
+<link rel="stylesheet" href="poster-sign.css"><link rel="stylesheet" href="scene-7-5.css">
+<div id="stage">
+  <p id="wait">Loading, about 10 seconds: the figures are being shaped.</p>
+  <canvas id="net"></canvas><canvas id="land"></canvas>
+  <svg id="paths" viewBox="0 0 1200 675"><path/><circle class="seed" r="6"/><ellipse class="ring"/></svg>
+  <svg id="mark" viewBox="0 0 122 50"><rect x="10" width="44" height="50" rx="5" fill="#B1BE4D"/><rect x="62" width="50" height="50" rx="5" fill="#80BDBD" opacity=".45"/><rect y="34" width="122" height="8" fill="#356259"/><text x="32" y="26">in</text><text x="87" y="26" opacity=".5">on</text></svg>
+
+  <p id="place">Havelland, <b>today</b></p>
+  <div class="say before" data-from="0" data-to="0"><h1>We are analysing the social networks to understand the people in our Living Labs.</h1><p><b>In each of the five</b>, we interview people to see who is connected, and how.</p></div>
+  <div id="card" data-from="1" data-to="1">How can integrated research <span class="in">in</span> and <span class="on">on</span> <span class="ll">Living&nbsp;Labs</span> contribute to the development of innovations for transformations towards <q></q>?</div>
+  <h1 id="ask" data-from="2" data-to="3">What is the vision for <q></q> in&nbsp;the&nbsp;Havelland in&nbsp;2040?</h1>
+  <div id="kept"></div>
+  <div class="say low" data-from="3" data-to="3"><p>People from the region work it out together. With every goal they agree on, the picture becomes clearer.</p></div>
+
+  <div id="bubble"><span></span><i></i></div>
+  <div class="dots"><b></b><b></b><b></b></div>
+
+  <h1 id="all" data-from="4" data-to="4">In each of the five Living Labs, people work out their own vision of sustainable and resilient agricultural and food systems.</h1>
+  <div id="names"></div>
+  <div id="sign-c"></div>
+</div>
+<script>
+  // The figures take some seconds of work: start only when the notice above has been drawn.
+  requestAnimationFrame(() => setTimeout(() => ["../style-samples/data/lands.js", "../style-samples/dist/vision.js", "poster-sign.js", "scene-7-5.js"]
+    .forEach((src) => document.body.append(Object.assign(document.createElement("script"), { src, async: false })))));
+</script>
+<script src="../handover.js"></script>
+</html>

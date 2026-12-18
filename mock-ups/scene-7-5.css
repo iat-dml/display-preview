@@ -1,0 +1,51 @@
+html, body { margin: 0; height: 100%; background: #fff; overflow: hidden; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1200px; height: 675px; transform-origin: 0 0; font-family: "Segoe UI", sans-serif; color: #16201d; cursor: default; user-select: none; overflow: hidden; }
+#wait { position: fixed; left: 0; right: 0; top: 45%; text-align: center; font-size: 18px; color: #465555; }
+canvas { position: absolute; inset: 0; width: 1200px; height: 675px; }
+#paths { position: absolute; inset: 0; width: 1200px; height: 675px; }
+#paths path { fill: none; stroke: #2f5f55; stroke-width: 2.4; stroke-linecap: round; }
+#paths .seed { fill: #2f5f55; stroke: #fff; stroke-width: 2; }
+#paths .ring { fill: none; stroke: #fff; stroke-width: 3; }
+#mark { position: absolute; left: 30px; top: 26px; width: 122px; height: 50px; }
+#mark text { font-size: 24px; font-weight: 600; text-anchor: middle; fill: #16201d; }
+
+[data-from] { opacity: 0; transition: opacity .35s ease; }
+[data-from].show { opacity: 1; transition: opacity .6s ease .5s; }
+h1 { margin: 0; font-size: 33px; line-height: 1.22; font-weight: 600; color: #356259; }
+.say { position: absolute; left: 690px; top: 205px; width: 480px; }
+.say p { margin: 0; font-size: 21px; line-height: 1.4; text-wrap: balance; }
+.say p b { font-weight: 600; color: #24443d; }
+.before { left: 676px; width: 500px; }
+.before h1 { margin-bottom: 16px; }
+.low { top: 400px; }
+.low.show { transition-delay: .3s; }
+
+#card { position: absolute; left: 690px; top: 190px; width: 416px; padding: 26px 30px 30px; border-radius: 6px; background: linear-gradient(135deg, #326158, #39463E); color: rgb(255 255 255 / .62); font-size: 22px; line-height: 1.45; font-weight: 600; }
+#card.show { transition-delay: 1.1s; }
+#card .in, #card .on { padding: 0 .18em; border-radius: .12em; color: #16201d; opacity: .8; }
+#card .in { background: #B1BE4D; }
+#card .on { background: #80BDBD; }
+#card .ll { box-shadow: inset 0 -.09em 0 #9EBC83; }
+#ask { position: absolute; left: 690px; top: 190px; width: 470px; }
+#ask.show { transition-delay: .75s; }
+q { quotes: none; }
+q span { visibility: hidden; } #kept span { position: absolute; left: 0; top: 0; transform-origin: 0 0; font-size: 33px; line-height: normal; font-weight: 600; white-space: pre; opacity: 0; transition: opacity .35s ease; }
+#kept.card span { opacity: 1; color: #fff; transition: opacity .6s ease 1.1s, transform .9s cubic-bezier(.5, 0, .2, 1), color .9s ease; }
+#kept.ask span { opacity: 1; color: #356259; transition: opacity .35s ease, transform 1.1s cubic-bezier(.5, 0, .2, 1), color .7s ease; }
+
+#place { position: absolute; left: 36px; top: 614px; margin: 0; font-size: 21px; color: #24443d; opacity: 0; transition: opacity .3s ease; }
+#place.show { opacity: 1; transition: opacity .5s ease 1s; }
+#place b { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+#bubble, .dots { position: absolute; left: 0; top: 0; opacity: 0; filter: drop-shadow(0 2px 3px rgb(36 51 46 / .16)); }
+#bubble span { display: block; padding: 8px 14px 9px; border: 1.8px solid #33443f; border-radius: 9px; background: #fff; font-size: 17px; line-height: 1.28; font-weight: 600; color: #24443d; white-space: nowrap; }
+#bubble i { position: absolute; bottom: -8px; width: 14px; height: 14px; margin-left: -7px; background: #fff; border: solid #33443f; border-width: 0 1.8px 1.8px 0; transform: rotate(45deg); }
+.dots { display: flex; gap: 5px; padding: 8px 11px; border: 1.8px solid #33443f; border-radius: 8px; background: #fff; }
+.dots b { width: 5.5px; height: 5.5px; border-radius: 50%; background: #33443f; }
+
+#all { position: absolute; left: 190px; top: 60px; width: 900px; font-size: 31px; }
+#all.show { transition-delay: 1.2s; }
+#names span { position: absolute; top: 484px; width: 200px; margin-left: -100px; text-align: center; font-size: 17px; line-height: 1.25; color: #24443d; opacity: 0; transition: opacity .25s ease; }
+#names.show span { opacity: 1; transition: opacity .6s ease var(--wait); }
+#sign-c { position: absolute; left: 36px; top: 562px; } #sign-c .sign p { max-width: 420px; }
+#sign-c .sign:not(.show) .draw { opacity: 0; } 

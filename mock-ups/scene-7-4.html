@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Scenes 7.4z and 7.4n, people</title>
+<link rel="stylesheet" href="poster-sign.css"><link rel="stylesheet" href="explorer-view.css"><link rel="stylesheet" href="scene-7-4.css">
+<div id="stage">
+  <p id="wait">Loading, about 10 seconds: the figures are being shaped.</p>
+  <canvas id="germany"></canvas><canvas id="net"></canvas>
+  <svg id="bubble" viewBox="0 0 46 34"><path d="M9 1.5H37a7.5 7.5 0 0 1 7.5 7.5v9a7.5 7.5 0 0 1-7.5 7.5H24L17 32.5V25.5H9A7.5 7.5 0 0 1 1.5 18V9A7.5 7.5 0 0 1 9 1.5Z"/><circle cx="13.5" cy="13.5" r="2.7"/><circle cx="23" cy="13.5" r="2.7"/><circle cx="32.5" cy="13.5" r="2.7"/></svg>
+  <svg id="mark" viewBox="0 0 122 50"><rect x="10" width="44" height="50" rx="5" fill="#B1BE4D"/><rect x="62" width="50" height="50" rx="5" fill="#80BDBD" opacity=".45"/><rect y="34" width="122" height="8" fill="#356259"/><text x="32" y="26">in</text><text x="87" y="26" opacity=".5">on</text></svg>
+  <img id="logo" src="assets/zukunft-land.svg" alt="Zukunft Land">
+  <div class="say" data-from="1" data-to="3"><h1 class="main">Living Labs are only <em>living</em><br>because of the people.</h1></div>
+  <div class="row" id="types"></div>
+  <div class="say low" data-from="2" data-to="2"><p>In each of the five, a regional network manager knows the region and opens the doors.</p></div>
+  <div class="say low" data-from="3" data-to="3"><p>Zukunft Land brings them together, within the regions and between them.</p></div>
+  <div id="sign-c"></div><div id="team"></div>
+  <p id="place">Example: <b>Havelland</b></p>
+  <div class="say late" data-from="4" data-to="4"><h1>We are analysing the social networks to understand the people in our Living Labs.</h1><p><b>In each of the five</b>, we interview people to see who is connected, and how.</p></div>
+  <div id="sign-b"></div>
+  <div id="sign-a"></div>
+</div>
+<script>
+  // The figures take about 10 s of work: start only when the notice above has been drawn.
+  requestAnimationFrame(() => setTimeout(() => ["../style-samples/data/germany.js", "../style-samples/data/lands.js", "../style-samples/dist/people.js", "poster-sign.js", "explorer-view.js", "scene-7-4.js"]
+    .forEach((src) => document.body.append(Object.assign(document.createElement("script"), { src, async: false })))));
+</script>
+<script src="../handover.js"></script>
+</html>

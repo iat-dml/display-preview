@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Scene 7.1, opening</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #111; overflow: hidden; }
+  #stage { position: absolute; inset: 0; margin: auto; aspect-ratio: 16 / 9; width: min(100vw, 177.78vh); container-type: inline-size;
+           background: linear-gradient(135deg, #326158, #39463E); color: #fff; font-family: "Segoe UI", sans-serif; overflow: hidden; }
+  #stage * { transition: all .9s ease; }
+  #logo { position: absolute; left: 8cqw; top: 16cqw; width: 22cqw; }
+  #name { position: absolute; left: 36cqw; right: 6cqw; top: 22cqw; font-size: 3.6cqw; line-height: 1.3; font-weight: 600; margin: 0; text-wrap: balance; }
+  #q { position: absolute; left: 8cqw; right: 8cqw; top: 17cqw; margin: 0; font-size: 4.1cqw; line-height: 1.42; font-weight: 600; opacity: 0; text-wrap: balance; }
+  #q span { padding: 0 .18em; margin: 0 -.18em; border-radius: .12em; }
+  .ll { box-shadow: inset 0 -.09em 0 #9EBC83; border-radius: 0 !important; padding: 0 !important; margin: 0 !important; }
+  .s1 #logo, .s2 #logo, .s3 #logo { left: 8cqw; top: 4.5cqw; width: 8.5cqw; }
+  .s1 #name, .s2 #name, .s3 #name { opacity: 0; }
+  .s1 #q, .s2 #q, .s3 #q { opacity: 1; }
+  .s2 .in, .s3 .in { background: #B1BE4D; color: #16201d; }
+  .s3 .on { background: #80BDBD; color: #16201d; }
+</style>
+<div id="stage">
+  <img id="logo" src="assets/zalf-iat-white.png" alt="ZALF IAT">
+  <p id="name">Innovation Centre for Agricultural System Transformation</p>
+  <p id="q">How can integrated research <span class="in">in</span> and <span class="on">on</span> <span class="ll">Living&nbsp;Labs</span> contribute to the development of innovations for transformations towards sustainable and resilient agricultural and food systems?</p>
+</div>
+<script>
+  const stage = document.getElementById("stage");
+  let step = Number(location.hash.slice(1)) || 0;
+  const show = (n) => { step = Math.max(0, Math.min(3, n)); stage.className = "s" + step; };
+  addEventListener("keydown", (e) => { if (["ArrowRight", " ", "PageDown"].includes(e.key)) show(step + 1); if (["ArrowLeft", "PageUp"].includes(e.key)) show(step - 1); });
+  addEventListener("click", () => show(step + 1));
+  show(step);
+</script>
+<script src="../handover.js"></script>
+</html>

@@ -1,0 +1,20 @@
+:root { --environment: #46A84F; --society: #458484; --institutions: #465555; --cross: #356259; }
+html, body { margin: 0; height: 100%; background: #fff; overflow: hidden; }
+svg { position: absolute; inset: 0; width: 100%; height: 100%; font-family: "Segoe UI", sans-serif; fill: #16201d; }
+nav { position: absolute; right: 10px; bottom: 8px; opacity: .55; } nav:hover { opacity: 1; }
+nav button { font: 13px "Segoe UI", sans-serif; padding: 4px 8px; border: 1px solid #888; background: #fff; cursor: pointer; } nav button.on { background: #356259; color: #fff; }
+
+.p, #panes, #band { opacity: 0; transition: opacity .8s ease; } .p.show, #panes.show, #band.show { opacity: 1; }
+.pale #land, .pale #panes, .pale #strands, .pale > .p.show { opacity: .22; } #band .dim { transition: opacity .8s ease; } .pale #band .dim { opacity: .28; }
+#under { fill: #9EBC83; transform-box: fill-box; transform-origin: left; transform: scaleX(0); transition: transform .7s ease .3s; } .pale #under { transform: none; }
+#land { transition: transform 1.2s ease, opacity .8s ease; }
+#panes text { text-anchor: middle; } .word { font-size: 76px; font-weight: 600; } .sub { font-size: 17px; }
+.ask { font-size: 15.5px; text-anchor: middle; } .kind { font-size: 17px; font-weight: 600; text-anchor: middle; }
+#band { clip-path: inset(0 100% 0 0); transition: clip-path 1.2s ease, opacity .1s; } #band.show { clip-path: inset(0 0 0 0); }
+#band > rect:first-child { fill: var(--cross); } #band text { font-size: 20px; font-weight: 600; fill: #fff; text-anchor: middle; }
+
+.strand path { fill: none; stroke-linecap: round; } .strand .halo { stroke: #fff; stroke-width: 11; } .strand .core { stroke-width: 6; }
+.strand path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.2s ease; } .strand.show path { stroke-dashoffset: 0; }
+.strand .seg { stroke-dasharray: none; } .strand circle { opacity: 0; } .strand.show circle { opacity: 1; transition: opacity .4s 1s; }
+.name { font-size: 21px; font-weight: 600; } .more { font-size: 17px; } .plate { fill: #fff; opacity: .88; }
+.rule { stroke: var(--institutions); stroke-width: 3; stroke-dasharray: 9 6; fill: none; } .plots { stroke: #fff; stroke-width: 1.1; fill: none; } .habitat { stroke: #fff; stroke-width: 6; fill: none; } .habitat + .habitat { stroke: var(--institutions); stroke-width: 3.2; }

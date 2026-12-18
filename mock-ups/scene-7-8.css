@@ -1,0 +1,22 @@
+html, body { margin: 0; height: 100%; background: #fff; overflow: hidden; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1200px; height: 675px; transform-origin: 0 0; font-family: "Segoe UI", sans-serif; color: #16201d; cursor: default; user-select: none; overflow: hidden; }
+#wait { position: fixed; left: 0; right: 0; top: 45%; text-align: center; font-size: 18px; color: #465555; }
+canvas, #under, #plan { position: absolute; inset: 0; width: 1200px; height: 675px; }
+#mark { position: absolute; left: 30px; top: 26px; width: 122px; height: 50px; }
+#mark text { font-size: 24px; font-weight: 600; text-anchor: middle; fill: #16201d; }
+
+#plan text { font-family: "Segoe UI", sans-serif; }
+#under line { stroke-linecap: round; }
+#under .corner { stroke: #8a9590; stroke-width: 1; stroke-dasharray: 3 4; }
+#under .rise { stroke-width: 1.6; stroke-dasharray: 4 4; }
+
+[data-from] { opacity: 0; transition: opacity .35s ease; }
+[data-from].show { opacity: 1; transition: opacity .6s ease 1.8s; }
+#lab-text.show { transition-delay: 3s; }
+h1 { margin: 0; font-size: 31px; line-height: 1.22; font-weight: 600; color: #356259; }
+.top { position: absolute; left: 190px; top: 38px; width: 900px; }
+#name { position: absolute; left: 540px; top: 584px; width: 200px; margin: 0; text-align: center; font-size: 17px; color: #24443d; }
+#note { position: absolute; right: 18px; bottom: 8px; margin: 0; font-size: 12px; color: #6c6c6c; }
+
+#sign-h { position: absolute; left: 36px; top: 562px; } #sign-h .sign p { max-width: 380px; }
+#sign-h .sign:not(.show) .draw { opacity: 0; } 

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Scene 7.8, Policy Labs</title>
+<link rel="stylesheet" href="poster-sign.css"><link rel="stylesheet" href="scene-7-8.css">
+<div id="stage">
+  <p id="wait">Loading, a few seconds: the figures are being shaped.</p>
+  <canvas id="land"></canvas><svg id="under" viewBox="0 0 1200 675"></svg><svg id="plan" viewBox="0 0 1200 675"></svg>
+  <svg id="mark" viewBox="0 0 122 50"><rect x="10" width="44" height="50" rx="5" fill="#B1BE4D"/><rect x="62" width="50" height="50" rx="5" fill="#80BDBD" opacity=".45"/><rect y="34" width="122" height="8" fill="#356259"/><text x="32" y="26">in</text><text x="87" y="26" opacity=".5">on</text></svg>
+
+  <h1 class="top" id="clash-text" data-from="1" data-to="1">Some innovations need new policies or regulations.</h1>
+  <h1 class="top" id="lab-text" data-from="2" data-to="2">We develop these with policy makers and evaluate them in our Living Labs, treating them as regulatory sandboxes.</h1>
+  <p id="name">East Brandenburg</p>
+  <p id="note">Placeholder: agri-PV in East Brandenburg stands for the project that 7.7 ends on.</p>
+  <div id="sign-h"></div>
+</div>
+<script>
+  // The figures take some seconds of work: start only when the notice above has been drawn.
+  requestAnimationFrame(() => setTimeout(() => ["../style-samples/dist/policy.js", "poster-sign.js", "scene-7-8.js"]
+    .forEach((src) => document.body.append(Object.assign(document.createElement("script"), { src, async: false })))));
+</script>
+<script src="../handover.js"></script>
+</html>
