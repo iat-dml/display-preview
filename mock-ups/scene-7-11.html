@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Scene 7.11, Cooperation within and beyond</title>
+<link rel="stylesheet" href="poster-sign.css"><link rel="stylesheet" href="scene-7-11.css">
+<div id="stage">
+  <p id="wait">Loading, a few seconds: the map of Germany is being shaped.</p>
+  <svg id="under" class="layer" viewBox="0 0 1200 675" aria-hidden="true">
+    <defs><radialGradient id="edge" cx="600" cy="350" r="660" gradientUnits="userSpaceOnUse"><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></radialGradient>
+      <linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+    <g id="dach"></g>        <rect width="1200" height="675" fill="url(#edge)"/><rect width="1200" height="190" fill="url(#top)"/>
+  </svg>
+  <canvas id="land"></canvas>
+  <svg id="over" class="layer" viewBox="0 0 1200 675" role="img" aria-label="The map of Germany with the five Living Labs, cooperation projects in them, and links to networks in Germany and Europe">
+    <defs><filter id="lift" x="-20%" y="-30%" width="140%" height="160%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#24332e" flood-opacity=".18"/></filter></defs>
+    <g id="was"><image href="assets/scene-7-10-end.png" x="0" y="120" width="1200" height="335"/></g>
+    <g id="fly"></g>
+    <g id="arcs"></g><g id="links"></g><g id="leaders"></g><g id="pins"></g><g id="tags"></g><g id="plates"></g><g id="pulses"></g>
+  </svg>
+  <svg id="mark" viewBox="0 0 122 50"><rect class="in" x="10" width="44" height="50" rx="5" fill="#B1BE4D"/><rect class="on" x="62" width="50" height="50" rx="5" fill="#80BDBD"/><rect y="34" width="122" height="8" fill="#356259"/><text class="in" x="32" y="26">in</text><text class="on" x="87" y="26">on</text></svg>
+
+  <h1 class="top" data-from="0" data-to="0">They will also test whether it could work in other places, beyond our Living Labs.</h1>
+  <h1 class="top" data-from="1" data-to="1">We are opening our Living Labs to IAT cooperation projects: externally funded projects that contribute to our goals.</h1>
+  <h1 class="top" data-from="2" data-to="2">We initiated a national network for Living Lab research in agricultural and food systems.</h1>
+  <h1 class="top" data-from="3" data-to="3">We share what we learn about Living Labs in networks for transdisciplinary and participatory research.</h1>
+  <h1 class="top" data-from="4" data-to="4">Across Europe, we work in partnerships and projects on agroecology and soil health.</h1>
+  <h1 class="top" data-from="5" data-to="5">Together, we develop Living Labs into lasting, participatory research infrastructure for agricultural and food systems.</h1>
+  <p id="note" data-from="0" data-to="0">Placeholder: agri-PV in East Brandenburg stands for the project that 7.7 ends on.</p>
+  <div id="sign-a"></div><div id="sign-k"></div>
+</div>
+<script>
+  // The map takes some seconds of work: start only when the notice above has been drawn.
+  requestAnimationFrame(() => setTimeout(() => ["../style-samples/data/germany.js", "../style-samples/dist/germany.js", "assets/europe.js", "poster-sign.js", "scene-7-11.js"]
+    .forEach((src) => document.body.append(Object.assign(document.createElement("script"), { src, async: false })))));
+</script>
+<script src="../handover.js"></script>
+</html>

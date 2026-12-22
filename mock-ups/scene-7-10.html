@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Scene 7.10, Data and models</title>
+<link rel="stylesheet" href="poster-sign.css"><link rel="stylesheet" href="scene-7-10.css">
+<div id="stage">
+  <p id="wait">Loading, a few seconds: the figures and the five landscapes are being shaped.</p>
+  <svg id="base" class="layer" viewBox="0 0 1200 675"></svg><canvas id="land"></canvas><svg id="over" class="layer" viewBox="0 0 1200 675"></svg>
+  <svg id="mark" viewBox="0 0 122 50"><rect class="in" x="10" width="44" height="50" rx="5" fill="#B1BE4D"/><rect class="on" x="62" width="50" height="50" rx="5" fill="#80BDBD"/><rect y="34" width="122" height="8" fill="#356259"/><text class="in" x="32" y="26">in</text><text class="on" x="87" y="26">on</text></svg>
+
+  <h1 class="top" data-from="0" data-to="0">Our social-ecological monitoring concept brings together changes across all our Living Labs.</h1>
+  <h1 class="top" data-from="1" data-to="1">Under one data policy, we document and store the data of all our research projects in the same way.</h1>
+  <h1 class="top" data-from="2" data-to="2">This way, the data can be found, combined and shown to the people we work with.</h1>
+  <h1 class="top" data-from="3" data-to="3">Models will test whether an innovation that works on one farm can scale up to a whole Living Lab.</h1>
+  <h1 class="top" data-from="4" data-to="4">They will also test whether it could work in other places, beyond our Living Labs.</h1>
+  <p id="note">Placeholder: agri-PV in East Brandenburg stands for the project that 7.7 ends on.</p>
+  <div id="sign-i"></div><div id="sign-a"></div>
+</div>
+<script>
+  // The figures and landscapes take some seconds of work: start only when the notice above has been drawn.
+  requestAnimationFrame(() => setTimeout(() => ["../style-samples/dist/monitoring.js", "poster-sign.js", "scene-7-10.js"]
+    .forEach((src) => document.body.append(Object.assign(document.createElement("script"), { src, async: false })))));
+</script>
+<script src="../handover.js"></script>
+</html>

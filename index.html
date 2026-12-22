@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Display preview</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="preview.css">
+</head>
+<body>
+<main id="list">
+  <header>
+    <h1>Display preview</h1>
+    <p>Work in progress. Texts, pictures and the order of the scenes are drafts and will change.</p>
+    <button id="all" type="button"></button>
+    <p class="how">Click the picture or press the right arrow key to go on, the left arrow key to go back. Best on a computer, in full screen.</p>
+  </header>
+  <ol id="scenes"></ol>
+  <footer>
+    <p>To comment, please note the scene and the step shown at the bottom of the screen, for example “7.2, step 3”.</p>
+    <details><summary>Data sources</summary><ul id="credits"></ul></details>
+    <p id="date"></p>
+  </footer>
+</main>
+<section id="player" hidden aria-label="Scene">
+  <iframe id="frame" title="Scene" allow="fullscreen"></iframe>
+  <nav>
+    <button id="close" type="button">All scenes</button>
+    <p id="where" aria-live="polite"></p>
+    <span class="draft">Draft</span>
+    <button id="back" type="button" aria-label="Back">←</button>
+    <button id="next" type="button" aria-label="Next">→</button>
+    <button id="full" type="button">Full screen</button>
+  </nav>
+</section>
+<script src="content.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>

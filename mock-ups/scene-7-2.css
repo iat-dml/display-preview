@@ -1,0 +1,15 @@
+:root { --environment: #46A84F; --society: #458484; --institutions: #465555; --cross: #356259; }
+html, body { margin: 0; height: 100%; background: #fff; overflow: hidden; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1200px; height: 675px; transform-origin: 0 0; font-family: "Segoe UI", sans-serif; color: #16201d; cursor: default; user-select: none; overflow: hidden; }
+svg { position: absolute; inset: 0; width: 1200px; height: 675px; fill: #16201d; }
+
+#green { position: absolute; inset: 0; background: linear-gradient(135deg, #326158, #39463E); color: #fff; }
+#far { position: absolute; left: 0; bottom: -43.2px; width: 1200px; } #logo { position: absolute; left: 96px; top: 54px; width: 102px; }
+#q { position: absolute; left: 96px; right: 96px; top: 192px; margin: 0; font-size: 49.2px; line-height: 1.42; font-weight: 600; text-wrap: balance; }
+#q .in, #q .on { padding: 0 .12em; margin: 0 -.12em; visibility: hidden; } #q .ll { box-shadow: inset 0 -.09em 0 #9EBC83; }
+#q .open { background: repeating-linear-gradient(90deg, #9EBC83 0 .26em, transparent .26em .42em) 0 100% / 100% .09em no-repeat; }
+
+#band > rect:first-child { fill: var(--cross); } #band text { font-size: 25px; font-weight: 600; fill: #fff; } #under { fill: #9EBC83; } .strand path { fill: none; stroke-linecap: round; stroke-dasharray: 1 1; } .strand .halo { stroke: #fff; stroke-width: 11; } .strand .core { stroke-width: 6; }
+#weave path { fill: none; stroke-linecap: round; }
+.name { font-size: 22px; font-weight: 600; } .more { font-size: 18px; }
+.rule { stroke: var(--institutions); stroke-width: 3; stroke-dasharray: 9 6; fill: none; }

@@ -1,0 +1,41 @@
+html, body { margin: 0; height: 100%; background: #fff; overflow: hidden; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1200px; height: 675px; transform-origin: 0 0; font-family: "Segoe UI", sans-serif; color: #16201d; cursor: default; user-select: none; overflow: hidden; }
+#wait { position: fixed; left: 0; right: 0; top: 45%; text-align: center; font-size: 18px; color: #465555; }
+canvas, svg.layer { position: absolute; inset: 0; width: 1200px; height: 675px; }
+
+#mark { position: absolute; left: 30px; top: 26px; width: 122px; height: 50px; }
+#mark text { font-size: 24px; font-weight: 600; text-anchor: middle; fill: #16201d; }
+#mark .in { transition: opacity .9s ease; } #mark rect.in { opacity: .45; } #mark text.in { opacity: .5; }
+#mark.both rect.in, #mark.both text.in { opacity: 1; }
+
+#eumap { position: absolute; left: 0; top: 0; width: 2480px; height: 2240px; transform-origin: 0 0; }  #dach path { fill: #dfe7de; stroke: #aebdb4; stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+
+.tag .stem { stroke: #24443d; stroke-width: 1.6; stroke-linecap: round; }
+.tag .card { fill: #fff; stroke: #24443d; stroke-width: 1.5; }
+.tag .rec { stroke: #9aa8a3; stroke-width: 1.4; stroke-linecap: round; }
+.tag .base { fill: #24332e; opacity: .18; }
+.trail { fill: none; stroke: #465555; stroke-width: 1.2; stroke-dasharray: 3 4; stroke-linecap: round; }
+.ripple { fill: none; stroke: #458484; stroke-width: 1.5; }
+
+.hub { fill: #356259; stroke: #fff; stroke-width: 2; }
+.arc { fill: none; stroke: #356259; stroke-width: 2; stroke-linecap: round; }
+.link { fill: none; stroke: #356259; stroke-width: 1.8; stroke-linecap: round; }
+.link.planned { stroke-width: 1.6; stroke-dasharray: 4 4; }
+.leader { stroke: #7d8b86; stroke-width: 1; }
+.pin { fill: #24332e; stroke: #fff; stroke-width: 1.5; }
+.pin.home { fill: #356259; }
+.plate rect { fill: #fff; stroke: #d3dcd8; stroke-width: 1; }
+.plate text { font-size: 15px; fill: #24443d; text-anchor: middle; } .plate text.name { font-weight: 600; } .plate text.small { font-size: 12.5px; fill: #465555; }
+.pulse { fill: #80BDBD; stroke: #fff; stroke-width: 1.2; }
+
+[data-from] { opacity: 0; transition: opacity .35s ease; }
+[data-from].show { opacity: 1; transition: opacity .6s ease 1s; }
+.instant [data-from] { transition: none !important; }
+h1 { margin: 0; font-size: 31px; line-height: 1.22; font-weight: 600; color: #356259; }
+.top { position: absolute; left: 190px; top: 38px; width: 900px; }
+#note { position: absolute; right: 18px; bottom: 8px; margin: 0; font-size: 12px; color: #6c6c6c; text-align: right; }
+#note.show { transition: none; }
+
+#sign-a, #sign-k { position: absolute; left: 36px; top: 562px; } #sign-a .sign p { max-width: 440px; } #sign-k .sign p { max-width: 420px; }
+#sign-a .sign:not(.show) .draw, #sign-k .sign:not(.show) .draw { opacity: 0; }
+#sign-k .sign p { text-shadow: 0 0 3px #fff, 0 0 6px #fff, 0 0 10px #fff; } 

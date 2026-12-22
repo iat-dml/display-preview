@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Scene 7.3, where we work: five Living Labs</title>
+<link rel="stylesheet" href="poster-sign.css"><link rel="stylesheet" href="explorer-view.css"><link rel="stylesheet" href="scene-7-3.css">
+<script> // before anything is drawn, so that the page opens exactly on the last picture of 7.2
+  function fit() { document.documentElement.style.setProperty("--k", Math.min(innerWidth / 1200, innerHeight / 675)); } fit(); addEventListener("resize", fit);
+</script>
+<div id="stage">
+  <canvas id="land"></canvas>
+  <svg viewBox="0 0 1200 675" role="img" aria-label="A block map of Germany; a figure with a magnifying glass shows the five Living Labs one by one">
+    <defs><clipPath id="inlens"><circle id="clip" r="1"/></clipPath><radialGradient id="shade"><stop offset=".9" stop-color="#24332e" stop-opacity=".17"/><stop offset="1" stop-color="#24332e" stop-opacity="0"/></radialGradient>
+      <radialGradient id="soft"><stop offset=".6" stop-color="#000"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+      <mask id="spread" maskUnits="userSpaceOnUse" x="-3" y="-3" width="1206" height="681"><rect x="-3" y="-3" width="1206" height="681" fill="#fff"/><g id="holes"></g></mask></defs>
+    <g id="way"><rect x="-3" y="-3" width="1206" height="681" fill="#fff" mask="url(#spread)"/>
+      <image id="old" href="assets/scene-7-2-end.png" width="1200" height="675" opacity=".22"/>
+      <g id="panes"></g>
+      <g id="places"></g><rect id="whole" fill="#356259"/>
+      <text id="l1" class="word" x="54" y="294"><tspan id="inter">Interdisciplinary </tspan><tspan opacity="0">place-based</tspan></text><text id="l2" class="word" x="54" y="323">and systems research</text><rect id="under" y="300" height="3" fill="#9EBC83"/></g>
+    <g id="labels" class="off"></g>
+    <path id="rays"/>
+    <g id="lens"><circle class="shade" fill="url(#shade)"/><circle class="glass"/><g clip-path="url(#inlens)"><image id="view"/></g><circle class="rim"/></g>
+    <g id="title"><text class="big" x="880" y="46"></text><text class="feature" x="880" y="78"></text></g>
+    <g id="ask"><rect id="chip" rx="5" fill="#356259" style="opacity: 0"/><text id="word" class="word">place-based</text><text class="claim" x="676" y="212" style="opacity: 0">We have established five</text><text class="claim" x="676" y="254" style="opacity: 0">Living Labs in Germany.</text></g>
+    <g id="mark" class="both" style="opacity: 0"><rect x="40" y="26" width="44" height="50" rx="5" fill="#B1BE4D"/><rect class="other" x="92" y="26" width="50" height="50" rx="5" fill="#80BDBD"/><rect x="30" y="60" width="122" height="8" fill="#356259"/><text x="62" y="52">in</text><text class="other" x="117" y="52">on</text></g>
+  </svg>
+  <div id="sign"></div>
+</div>
+<script src="../style-samples/data/germany.js"></script>
+<script src="../style-samples/dist/germany.js"></script>
+<script src="poster-sign.js"></script><script src="explorer-view.js"></script><script src="domains.js"></script>
+<script src="scene-7-3.js"></script>
+<script src="../handover.js"></script>
+</html>

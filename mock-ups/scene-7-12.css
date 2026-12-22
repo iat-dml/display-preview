@@ -1,0 +1,24 @@
+html, body { margin: 0; height: 100%; background: #fff; overflow: hidden; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1200px; height: 675px; transform-origin: 0 0; font-family: "Segoe UI", sans-serif; color: #16201d; cursor: default; user-select: none; overflow: hidden; }
+#was { position: absolute; inset: 0; width: 1200px; height: 675px; }
+
+#mark { position: absolute; left: 30px; top: 26px; width: 122px; height: 50px; }
+#mark text { font-size: 24px; font-weight: 600; text-anchor: middle; fill: #16201d; }
+#logo { position: absolute; right: 36px; top: 24px; height: 58px; }
+
+.item { position: absolute; left: 0; top: 0; }
+.item svg.sheet { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; filter: drop-shadow(0 2px 3px rgb(36 51 46 / .18)); }
+.item .paper { fill: #fff; } .item .line { fill: none; stroke: #326158; stroke-width: 2.3; stroke-linecap: round; } .item .head { fill: #326158; } .item .letter { fill: #fff; font-weight: 600; } .item .words { fill: none; stroke: #a9bcb5; stroke-width: 2.1; }
+.item .faces { position: absolute; left: 0; top: 0; display: flex; transform-origin: 0 0; } .item .face { width: 80px; height: 80px; } .item .face + .face { margin-left: -40px; }
+.item .text { position: absolute; transform: translateY(-50%); }
+.item .text b { display: block; font-size: 20.5px; line-height: 1.2; font-weight: 600; color: #24443d; } .item .text span { display: block; font-size: 16.5px; line-height: 1.28; margin-top: 2px; } .item .text .who { font-size: 17px; color: #465555; }
+
+#sign-k { position: absolute; left: 36px; top: 562px; } #sign-k .sign p { max-width: 420px; }
+#sign-k.gone .sheet, #sign-k.gone .faces { visibility: hidden; } #sign-k.gone .sign p { opacity: 0; transition: opacity .3s ease 0s; }
+
+[data-from] { opacity: 0; transition: opacity .35s ease; }
+[data-from].show { opacity: 1; transition: opacity .6s ease .8s; }
+.instant [data-from], .instant #sign-k .sign p { transition: none !important; }
+h1 { margin: 0; font-size: 31px; line-height: 1.22; font-weight: 600; color: #356259; }
+.top { position: absolute; left: 190px; top: 38px; width: 900px; }
+#note { position: absolute; right: 18px; bottom: 6px; margin: 0; font-size: 12px; color: #6c6c6c; text-align: right; }

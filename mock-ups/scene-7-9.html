@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Scene 7.9, Monitoring</title>
+<link rel="stylesheet" href="poster-sign.css"><link rel="stylesheet" href="scene-7-9.css">
+<div id="stage">
+  <p id="wait">Loading, a few seconds: the figures and the five landscapes are being shaped.</p>
+  <canvas id="land"></canvas><svg id="under" viewBox="0 0 1200 675"></svg><svg id="plan" viewBox="0 0 1200 675"></svg><svg id="over" viewBox="0 0 1200 675"></svg>
+  <svg id="mark" viewBox="0 0 122 50"><rect class="in" x="10" width="44" height="50" rx="5" fill="#B1BE4D"/><rect class="on" x="62" width="50" height="50" rx="5" fill="#80BDBD"/><rect y="34" width="122" height="8" fill="#356259"/><text class="in" x="32" y="26">in</text><text class="on" x="87" y="26">on</text></svg>
+
+  <h1 class="top" id="lab-text" data-from="0" data-to="0">We develop these with policy makers and evaluate them in our Living Labs, treating them as regulatory sandboxes.</h1>
+  <h1 class="top" id="change-text" data-from="2" data-to="2">We assess whether transformation is being achieved, and what our Living Labs contribute to it.</h1>
+  <h1 class="top" id="scale-text" data-from="3" data-to="3">We monitor at every scale: sensors in the field, practice partners on the farm, satellites over the region.</h1>
+  <h1 class="top" id="concept-text" data-from="4" data-to="4">Our social-ecological monitoring concept brings together changes across all our Living Labs.</h1>
+  <p id="note">Placeholder: agri-PV in East Brandenburg stands for the project that 7.7 ends on.</p>
+  <div id="sign-h"></div><div id="sign-i"></div>
+  <svg id="turn" viewBox="0 0 1200 675" style="display: none"></svg>
+</div>
+<script>
+  // The figures and landscapes take some seconds of work: start only when the notice above has been drawn.
+  requestAnimationFrame(() => setTimeout(() => ["../style-samples/dist/monitoring.js", "poster-sign.js", "domains.js", "scene-7-9.js"]
+    .forEach((src) => document.body.append(Object.assign(document.createElement("script"), { src, async: false })))));
+</script>
+<script src="../handover.js"></script>
+</html>
